@@ -10,7 +10,7 @@ body {
 }
 
 .page {
-  max-width: 480px;
+  max-width: 528px;
   margin: 0 auto;
   padding-inline: 24px;
   display: flex;
@@ -63,6 +63,35 @@ body {
   white-space: pre-wrap;
 }
 
+/* Stacked full-width sections (Services, Tools) */
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.tools-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.1px;
+  color: #f0f0f0;
+}
+
+.tool-sep {
+  width: 2px;
+  height: 2px;
+  flex-shrink: 0;
+  background-color: #f0f0f0;
+}
+
 /* Services / footer two-column layout */
 
 .columns {
@@ -91,15 +120,6 @@ body {
   width: 100%;
 }
 
-.tool-link {
-  color: #f0f0f0;
-  text-decoration: none;
-  transition: color 150ms ease;
-}
-
-.tool-link:hover {
-  color: #83d2cd;
-}
 
 /* Projects */
 
@@ -164,47 +184,21 @@ body {
   display: flex;
   flex-direction: column;
   gap: 4px;
-}
-
-.link {
-  display: inline-flex;
-  align-items: flex-start;
-  text-decoration: none;
-  gap: 2px;
-}
-
-.link-text {
-  font-family: inherit;
   font-size: 12px;
   line-height: 16px;
   letter-spacing: 0.1px;
   color: #f0f0f0;
-  text-decoration: underline 1px dotted #666666;
-  text-underline-offset: 2px;
-  padding: 2px;
-  margin: -2px;
 }
 
-.link:not(.link--muted) .link-text {
+.link {
+  color: inherit;
+  text-decoration: underline 1px dotted #888888;
+  text-underline-offset: 2px;
   transition: color 150ms ease, background-color 150ms ease, text-decoration-color 150ms ease;
 }
 
-.link:not(.link--muted):hover .link-text {
+.link:hover {
   background-color: rgba(131, 210, 205, 0.1);
   color: #83d2cd;
   text-decoration-color: #83d2cd;
-}
-
-.link-arrow {
-  flex-shrink: 0;
-  margin-top: 3px;
-  fill: #83d2cd;
-}
-
-.link--muted .link-text {
-  color: #666666;
-}
-
-.link--muted .link-arrow {
-  fill: #666666;
 }

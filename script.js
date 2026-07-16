@@ -6,7 +6,7 @@ function playSound(sound) {
   instance.play().catch(() => {});
 }
 
-document.querySelectorAll(".project-card, .link:not(.link--muted), .tool-link").forEach((el) => {
+document.querySelectorAll(".project-card, .link").forEach((el) => {
   el.addEventListener("mouseenter", () => playSound(hoverSound));
 });
 
