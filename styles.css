@@ -91,6 +91,16 @@ body {
   width: 100%;
 }
 
+.tool-link {
+  color: #f0f0f0;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.tool-link:hover {
+  color: #83d2cd;
+}
+
 /* Projects */
 
 .projects {
@@ -115,6 +125,7 @@ body {
   flex-direction: column;
   align-items: flex-start;
   border: 1px solid #242424;
+  text-decoration: none;
 }
 
 .project-card:hover {
@@ -124,7 +135,7 @@ body {
 .project-image {
   align-self: stretch;
   flex-shrink: 0;
-  height: 320px;
+  aspect-ratio: 4 / 3;
   background-size: cover;
   background-position: 50%;
 }

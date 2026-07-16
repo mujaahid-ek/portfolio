@@ -6,10 +6,10 @@ function playSound(sound) {
   instance.play().catch(() => {});
 }
 
-document.querySelectorAll(".project-card, .link:not(.link--muted)").forEach((el) => {
+document.querySelectorAll(".project-card, .link:not(.link--muted), .tool-link").forEach((el) => {
   el.addEventListener("mouseenter", () => playSound(hoverSound));
 });
 
-document.querySelectorAll("a.link").forEach((el) => {
+document.querySelectorAll("a[href]").forEach((el) => {
   el.addEventListener("click", () => playSound(selectSound));
 });
